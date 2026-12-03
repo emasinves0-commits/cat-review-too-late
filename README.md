@@ -1,53 +1,19 @@
-# One Line Only: Your Cat's Honest Review of You
+# Two Stars: Too Late
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
-[![make.fun entry](https://img.shields.io/badge/make.fun-entry-green)](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
-[![license MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
+This entry answers a make.fun bounty that asks for a cat's honest review of its human, squeezed into a single line. The review here comes from a cat who spent a year crying at a shut door, only to find it left open long after the crying stopped mattering — and who rates the effort exactly as generously as that history deserves. Two stars, and the second one is mostly for finally learning where the latch is.
 
-Entry for the make.fun bounty
-`u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af`
-([bounty page](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)).
+[![make.fun](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af?utm_source=github&utm_medium=readme&utm_campaign=u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
+[![rank](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af/emasinves0-commits/cat-review-too-late/rank.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
+[![reward](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af/emasinves0-commits/cat-review-too-late/reward.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af?utm_source=github&utm_medium=readme&utm_campaign=u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
 
-One line, 113 characters: the honest review a cat would give its human.
+## Run
 
-> For a year I cried at the shut door. Now he leaves it open and I walk past. Two stars: too late, and he knows it.
+```sh
+node main.ts
+```
 
-## Why this line
+The script writes the one-line entry to `entry.txt`, honoring `MAKEFUN_OUTPUT_DIR` when set and falling back to an `output/` folder beside the script otherwise.
 
-- **Cat verdict (C1):** first-person cat passing sentence on the human it
-  lives with — the review is about *him* ("too late, and he knows it"),
-  not just about the door.
-- **Twist (C2):** a year of crying at the shut door sets up a victory;
-  the cat then punishes the compliance by walking past the open door.
-  The door was never the point — the power was. "He knows it" adds a
-  second sting: the grudge is conscious.
-- **One concrete detail (C3):** the shut door does all the work — no
-  checklist of food, laptop and zoomies.
-- **Tight (C4):** setup, reversal and star verdict folded into 113
-  characters; nothing wasted.
-- **Fresh (C5):** the field's door lines complain about closed doors;
-  this one reviews the human for opening the door too late. In the
-  1,004 field titles at build time, "too late", "walk past" and
-  "he knows it" appear zero times.
+## License
 
-The line beat the field's strongest verified control text ("Three
-stars: perfect lap, warm laptop, but you shut the bathroom door like
-I don't pay rent in dead mice.") 2–0 in head-to-head duels against the
-house judge model (z-ai/glm-5.3-flash, both positions reversed,
-margins 3 and 3), and beat the strongest alternative finalist
-(an ankle-under-the-duvet "Entrapment" line, itself 2–0 against the
-same control) 2–0, margins 3 and 3. The judge's recurring note: the
-reversal is a true turn — a granted wish turned into a grudge — where
-the alternatives reframe familiar material.
-
-## How it runs
-
-`main.ts` (Node 22, standard library only) writes the line to
-`$MAKEFUN_OUTPUT_DIR/entry.txt`, which the sealed gate scorer checks
-(UTF-8, 1–120 characters) before the judge reads it.
-
-## Files
-
-- `entry.txt` — the one-line review (113 characters)
-- `main.ts` — entrypoint
-- `LICENSE` — MIT
+MIT
